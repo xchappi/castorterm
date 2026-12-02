@@ -6,8 +6,9 @@ Run Claude Code, OpenCode, Codex or a plain shell side by side, grouped by
 **workspace → project → session**, and see at a glance which agent is
 working, which one is waiting for you and where each one is running.
 
-> Status: **pre-alpha**. Tabs, a workspace/project sidebar and agent
-> launchers work; agent status and cwd/branch display are next.
+> Status: **unmaintained, archived in December 2026**. castorterm is no
+> longer developed. For running several coding agents with per-agent status,
+> existing tools such as [Herdr](https://herdr.dev) already cover this.
 
 ## Goals
 
